@@ -133,6 +133,7 @@
 | [1089-duplicate-zeros](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Bit Manipulation
@@ -252,6 +253,7 @@
 | [0002-add-two-numbers](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0002-add-two-numbers) |
 | [0092-reverse-linked-list-ii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0092-reverse-linked-list-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0876-middle-of-the-linked-list) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
