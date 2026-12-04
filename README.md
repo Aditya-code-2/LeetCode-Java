@@ -128,6 +128,7 @@
 | [0088-merge-sorted-array](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0189-rotate-array) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0876-middle-of-the-linked-list](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1089-duplicate-zeros) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -250,6 +251,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0002-add-two-numbers) |
 | [0092-reverse-linked-list-ii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0092-reverse-linked-list-ii) |
+| [0876-middle-of-the-linked-list](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
