@@ -95,6 +95,7 @@
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3354-make-array-elements-equal-to-zero](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3354-make-array-elements-equal-to-zero) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -119,6 +120,7 @@
 | [2409-count-days-spent-together](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2409-count-days-spent-together) |
 | [2437-number-of-valid-clock-times](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2437-number-of-valid-clock-times) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3884-first-matching-character-from-both-ends) |
 ## Two Pointers
@@ -321,6 +323,7 @@
 | [0020-valid-parentheses](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0094-binary-tree-inorder-traversal) |
 | [0227-basic-calculator-ii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0227-basic-calculator-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Binary Search Tree
 |  |
 | ------- |
