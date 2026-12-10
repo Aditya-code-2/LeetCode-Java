@@ -32,6 +32,7 @@
 | [1882-process-tasks-using-servers](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1882-process-tasks-using-servers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2256-minimum-average-difference](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2295-replace-elements-in-an-array) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2903-find-indices-with-index-and-value-difference-i) |
@@ -63,6 +64,7 @@
 | [0169-majority-element](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0560-subarray-sum-equals-k](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0560-subarray-sum-equals-k) |
+| [2295-replace-elements-in-an-array](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2295-replace-elements-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -95,6 +97,7 @@
 | [0999-available-captures-for-rook](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0999-available-captures-for-rook) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2295-replace-elements-in-an-array) |
 | [3354-make-array-elements-equal-to-zero](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3354-make-array-elements-equal-to-zero) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Prefix Sum
