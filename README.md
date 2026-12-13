@@ -121,6 +121,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0387-first-unique-character-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0557-reverse-words-in-a-string-iii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1844-replace-all-digits-with-characters](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1844-replace-all-digits-with-characters) |
 | [1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1850-minimum-adjacent-swaps-to-reach-the-kth-smallest-number) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/2243-calculate-digit-sum-of-a-string) |
