@@ -161,6 +161,7 @@
 | [0096-unique-binary-search-trees](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0189-rotate-array) |
 | [0227-basic-calculator-ii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0227-basic-calculator-ii) |
+| [0319-bulb-switcher](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0509-fibonacci-number) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1352-product-of-the-last-k-numbers) |
@@ -362,4 +363,8 @@
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1352-product-of-the-last-k-numbers) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
