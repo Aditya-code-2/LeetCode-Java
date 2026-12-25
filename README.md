@@ -150,6 +150,7 @@
 |  |
 | ------- |
 | [0397-integer-replacement](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0397-integer-replacement) |
+| [0672-bulb-switcher-ii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0672-bulb-switcher-ii) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Math
 |  |
@@ -163,6 +164,7 @@
 | [0227-basic-calculator-ii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0227-basic-calculator-ii) |
 | [0319-bulb-switcher](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0672-bulb-switcher-ii) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -179,6 +181,7 @@
 | [0100-same-tree](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -188,6 +191,7 @@
 | [0100-same-tree](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0101-symmetric-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/1267-count-servers-that-communicate) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Aditya-code-2/LeetCode-Java/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
